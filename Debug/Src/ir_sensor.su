@@ -1,0 +1,1 @@
+../Src/ir_sensor.cpp:11:9:static uint8_t IRSensor::read()	8	static

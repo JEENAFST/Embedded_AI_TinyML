@@ -1,0 +1,1 @@
+../Src/tinyml.cpp:6:5:int TinyML::predict(const uint8_t*)	16	static

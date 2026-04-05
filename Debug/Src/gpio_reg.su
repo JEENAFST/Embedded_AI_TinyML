@@ -1,0 +1,4 @@
+../Src/gpio_reg.cpp:27:6:static void GPIO::init()	4	static
+../Src/gpio_reg.cpp:40:9:static uint8_t GPIO::readPA0()	4	static
+../Src/gpio_reg.cpp:45:6:static void GPIO::setPD12()	4	static
+../Src/gpio_reg.cpp:50:6:static void GPIO::resetPD12()	4	static
